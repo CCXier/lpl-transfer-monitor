@@ -79,6 +79,7 @@ WXPUSHER_UID = os.environ.get("WXPUSHER_UID")
 # 监控的战队官微 UID (目前是 LPL 的，如果你加了 LCK 可以继续在下面加)
 CLUBS = {
     "AL": "6198774314",
+    "TE": "8433218054",
     "BLG": "5926660141",
     "EDG": "5235726837",
     "JDG": "6174976862",
